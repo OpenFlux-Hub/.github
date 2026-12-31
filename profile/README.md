@@ -67,6 +67,9 @@ OpenFlux-Hub (GitHub)          腾讯云 CNB (cnb.cool/OpenFlux-Hub)
 以下贡献者由 GitHub Actions 每日自动聚合自 `OpenFlux-Hub` 组织下全部公开仓库（主程序、扩展索引与各设备/功能扩展仓），点击任意头像即可跳转到对应开发者的 GitHub 主页：
 
 <!-- ORG-CONTRIBUTORS:START -->
+<div align="center">
+  <a href="https://github.com/estrellakuta" title="@estrellakuta · 114 次提交 · 11 个仓库" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/OpenFlux-Hub/.github/main/profile/avatars/estrellakuta.svg" width="56" height="56" alt="@estrellakuta" /></a>&nbsp;<a href="https://github.com/onekuta" title="@onekuta · 12 次提交 · 1 个仓库" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/OpenFlux-Hub/.github/main/profile/avatars/onekuta.svg" width="56" height="56" alt="@onekuta" /></a>
+</div>
 <!-- ORG-CONTRIBUTORS:END -->
 
 ## 许可证

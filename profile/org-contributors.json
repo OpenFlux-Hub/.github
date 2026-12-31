@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "org": "OpenFlux-Hub",
+  "scope": "org",
+  "repoCount": 11,
+  "totalCount": 2,
+  "updatedAt": "2026-12-31T12:59:18.113Z",
+  "contributors": [
+    {
+      "id": "372259642",
+      "login": "estrellakuta",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/372259642?v=4&s=80",
+      "htmlUrl": "https://github.com/estrellakuta",
+      "contributions": 114,
+      "repos": [
+        ".github",
+        "ext-mchose-keyboard",
+        "ext-mchose-mouse",
+        "ext-sparklink-keyboard",
+        "ext-via-keyboard",
+        "ext-zmk-keyboard",
+        "extension-registry",
+        "feat-auto-switch",
+        "feat-gif-lighting",
+        "feat-rgb-sync",
+        "openflux-hub"
+      ],
+      "repoCount": 11
+    },
+    {
+      "id": "347344715",
+      "login": "onekuta",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/347344715?v=4&s=80",
+      "htmlUrl": "https://github.com/onekuta",
+      "contributions": 12,
+      "repos": [
+        "openflux-hub"
+      ],
+      "repoCount": 1
+    }
+  ]
+}
