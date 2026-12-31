@@ -62,6 +62,13 @@ OpenFlux-Hub (GitHub)          腾讯云 CNB (cnb.cool/OpenFlux-Hub)
 
 欢迎提交 Issue 或 Pull Request 参与新设备协议适配、功能扩展开发与文档完善。
 
+## 代码贡献者 (Contributors)
+
+以下贡献者由 GitHub Actions 每日自动聚合自 `OpenFlux-Hub` 组织下全部公开仓库（主程序、扩展索引与各设备/功能扩展仓），点击任意头像即可跳转到对应开发者的 GitHub 主页：
+
+<!-- ORG-CONTRIBUTORS:START -->
+<!-- ORG-CONTRIBUTORS:END -->
+
 ## 许可证
 
 本组织下开源项目默认采用 **MIT License**，具体授权条款以各仓库根目录的 `LICENSE` 文件为准。
