@@ -64,7 +64,7 @@ OpenFlux-Hub (GitHub)          腾讯云 CNB (cnb.cool/OpenFlux-Hub)
 
 ## 代码贡献者 (Contributors)
 
-以下贡献者由 GitHub Actions 每日自动聚合自 `OpenFlux-Hub` 组织下全部公开仓库（主程序、扩展索引与各设备/功能扩展仓），点击任意头像即可跳转到对应开发者的 GitHub 主页：
+感谢每一位向 **OpenFlux-Hub** 全组织仓库贡献代码的开发者。
 
 <!-- ORG-CONTRIBUTORS:START -->
 <div align="center">
