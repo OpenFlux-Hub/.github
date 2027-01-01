@@ -1,4 +1,6 @@
-# OpenFlux Hub
+<div align="center">
+  <img src="https://raw.githubusercontent.com/OpenFlux-Hub/.github/main/profile/readme-banner.png" alt="OpenFlux Hub — 开源跨品牌模块化外设驱动底座" width="100%" />
+</div>
 
 这里是 **[OpenFlux Hub](https://openflux.work/)** 的开源代码组织，由 [乐禾泽（Kutaze）](https://github.com/onekuta) 发起并与社区贡献者共同维护。
 
