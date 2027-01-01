@@ -57,7 +57,9 @@ OpenFlux-Hub (GitHub)          腾讯云 CNB (cnb.cool/OpenFlux-Hub)
 - **开发者文档**：[https://openflux.work/zh-hans/docs/](https://openflux.work/zh-hans/docs/)
 - **国内高速下载**：[https://cnb.cool/OpenFlux-Hub/openflux-hub/-/releases](https://cnb.cool/OpenFlux-Hub/openflux-hub/-/releases)
 - **问题反馈与新设备适配**：[GitHub Issues](https://github.com/OpenFlux-Hub/openflux-hub/issues)
+- **社区讨论**：[GitHub Discussions](https://github.com/OpenFlux-Hub/openflux-hub/discussions)
 - **QQ 交流群**：`1131310645`
+- **官方联系邮箱**：[`contact@openflux.work`](mailto:contact@openflux.work)
 - **赞助与支持**：[爱发电 (afdian.com/a/Kutaze)](https://afdian.com/a/Kutaze)
 
 欢迎提交 Issue 或 Pull Request 参与新设备协议适配、功能扩展开发与文档完善。
