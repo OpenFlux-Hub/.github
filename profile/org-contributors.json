@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "org": "OpenFlux-Hub",
   "scope": "org",
-  "repoCount": 11,
+  "repoCount": 12,
   "totalCount": 2,
-  "updatedAt": "2026-12-31T12:59:18.113Z",
+  "updatedAt": "2027-01-01T09:24:45.644Z",
   "contributors": [
     {
       "id": "372259642",
@@ -32,11 +32,13 @@
       "login": "onekuta",
       "avatarUrl": "https://avatars.githubusercontent.com/u/347344715?v=4&s=80",
       "htmlUrl": "https://github.com/onekuta",
-      "contributions": 12,
+      "contributions": 48,
       "repos": [
+        ".github",
+        "openflux-docs",
         "openflux-hub"
       ],
-      "repoCount": 1
+      "repoCount": 3
     }
   ]
 }
