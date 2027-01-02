@@ -72,7 +72,7 @@ OpenFlux-Hub (GitHub)          腾讯云 CNB (cnb.cool/OpenFlux-Hub)
 
 <!-- ORG-CONTRIBUTORS:START -->
 <div align="center">
-  <a href="https://github.com/estrellakuta" title="@estrellakuta · 114 次提交 · 11 个仓库" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/OpenFlux-Hub/.github/main/profile/avatars/estrellakuta.svg" width="56" height="56" alt="@estrellakuta" /></a>&nbsp;<a href="https://github.com/onekuta" title="@onekuta · 48 次提交 · 3 个仓库" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/OpenFlux-Hub/.github/main/profile/avatars/onekuta.svg" width="56" height="56" alt="@onekuta" /></a>
+  <a href="https://github.com/estrellakuta" title="@estrellakuta · 114 次提交 · 11 个仓库" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/OpenFlux-Hub/.github/main/profile/avatars/estrellakuta.svg" width="56" height="56" alt="@estrellakuta" /></a>&nbsp;<a href="https://github.com/onekuta" title="@onekuta · 64 次提交 · 3 个仓库" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/OpenFlux-Hub/.github/main/profile/avatars/onekuta.svg" width="56" height="56" alt="@onekuta" /></a>
 </div>
 <!-- ORG-CONTRIBUTORS:END -->
 
